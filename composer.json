@@ -29,7 +29,7 @@
         "psr/event-dispatcher": "^1.0",
         "symfony/mailer": "^6.4 || ^7.0 || ^8.0",
         "symfony/mime": "^6.4 || ^7.0 || ^8.0",
-        "yiisoft/yii2": ">=2.0.4"
+        "yiisoft/yii2": "^2.0.55"
     },
     "require-dev": {
         "maglnet/composer-require-checker": "^4.7",
