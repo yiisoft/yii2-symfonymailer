@@ -30,4 +30,4 @@ jobs:
   composer-require-checker:
     uses: yiisoft/yii2-actions/.github/workflows/composer-require-checker.yml@master
     with:
-      php-version: "[8.1]"
+      php-version: "[8.3]"
