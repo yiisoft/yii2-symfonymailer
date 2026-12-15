@@ -10,7 +10,8 @@ Yii Framework 2 Symfony mailer extension Change Log
 - Enh #81: Remove unnecessary files from Composer package (s1lver)
 - Enh #84: Add support for Symfony Mailer v8 (rntluca)
 - Enh #96: Replace Psalm with PHPStan, run Infection with PHPStan and use `yiisoft/yii2-actions` workflows (terabytesoftw)
-- Enh #: Raise min version `yiisoft/yii2` to 2.0.55 (@s1lver)
+- Enh #98: Raise min version `yiisoft/yii2` to 2.0.55 (@s1lver)
+- Enh #98: Raise min version to PHP 8.3 (@s1lver)
 
 4.0.0 Jan 29, 2024
 ------------------
