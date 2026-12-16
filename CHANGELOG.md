@@ -1,7 +1,12 @@
 Yii Framework 2 Symfony mailer extension Change Log
 ================================================
 
-5.0.0 under development
+5.1.0 under development
+-----------------------
+
+
+
+5.0.0 December 16, 2026
 -----------------------
 
 - Chg #82: Fix `Message` subclass serialization with `__serialize()` and `__unserialize()` (BC break) (terabytesoftw)
@@ -13,6 +18,7 @@ Yii Framework 2 Symfony mailer extension Change Log
 - Enh #98: Raise min version `yiisoft/yii2` to 2.0.55 (@s1lver)
 - Enh #98: Raise min version to PHP 8.3 (@s1lver)
 
+
 4.0.0 Jan 29, 2024
 ------------------
 
@@ -23,6 +29,7 @@ Yii Framework 2 Symfony mailer extension Change Log
 - Enh #45: Added option to create transport from Dsn object (Swanty)
 - Enh #50: Forward transport logs to the Yii Logger (sammousa) 
 - Enh #49: Removed dependency on SymfonyMailer class (sammousa)
+
 
 3.0.0 December 05, 2022
 -----------------------
