@@ -29,4 +29,3 @@ jobs:
     uses: yiisoft/yii2-actions/.github/workflows/phpstan.yml@master
     with:
       configuration: phpstan.neon
-      php-version: "[8.3]"

@@ -1,9 +1,10 @@
 Yii Framework 2 Symfony mailer extension Change Log
 ================================================
 
-5.1.0 under development
+5.0.1 under development
 -----------------------
 
+- Bug #99: Restore Symfony Mailer v8 support dropped from `composer.json` in `5.0.0` (terabytesoftw)
 
 
 5.0.0 December 16, 2026

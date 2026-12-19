@@ -27,8 +27,8 @@
     "require": {
         "php": ">=8.3",
         "psr/event-dispatcher": "^1.0",
-        "symfony/mailer": "^7.4",
-        "symfony/mime": "^7.4",
+        "symfony/mailer": "^7.4 || ^8.0",
+        "symfony/mime": "^7.4 || ^8.0",
         "yiisoft/yii2": "^2.0.55"
     },
     "require-dev": {

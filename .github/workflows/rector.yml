@@ -23,5 +23,3 @@ on:
 jobs:
   rector:
     uses: yiisoft/yii2-actions/.github/workflows/rector.yml@master
-    with:
-      php-version: "[8.5]"
