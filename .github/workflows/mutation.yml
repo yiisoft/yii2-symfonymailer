@@ -27,4 +27,3 @@ jobs:
       STRYKER_DASHBOARD_API_KEY: ${{ secrets.STRYKER_DASHBOARD_API_KEY }}
     with:
       phpstan: true
-      php-version: "[8.3]"
