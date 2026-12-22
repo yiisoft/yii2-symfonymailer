@@ -38,7 +38,7 @@
         "phpunit/phpunit": "^10.5",
         "symplify/easy-coding-standard": "^13.2",
         "rector/rector": "^2.6",
-        "mspirkov/yii2-rector": "^0.1",
+        "mspirkov/yii2-rector": "^0.2",
         "friendsofphp/php-cs-fixer": "^3.95"
     },
     "suggest": {
